@@ -1,0 +1,39 @@
+{
+  "mode": "patterns",
+  "sync": false,
+  "autoBackup": false,
+  "passthrough": "localhost, 127.0.0.1, ::1",
+  "theme": "",
+  "container": {},
+  "commands": {
+    "excludeHost": "",
+    "includeHost": "",
+    "setProxy": "",
+    "setTabProxy": ""
+  },
+  "data": [
+    {
+      "active": true,
+      "cc": "",
+      "city": "",
+      "color": "#ff9999",
+      "exclude": [],
+      "hostname": "127.0.0.1",
+      "include": [
+        {
+          "pattern": "*",
+          "type": "wildcard"
+        }
+      ],
+      "pac": "",
+      "pacString": "",
+      "password": "",
+      "port": "8080",
+      "proxyDNS": true,
+      "tabProxy": [],
+      "title": "Burp Suite - All Traffic",
+      "type": "http",
+      "username": ""
+    }
+  ]
+}
